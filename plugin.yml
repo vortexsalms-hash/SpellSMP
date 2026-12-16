@@ -1,0 +1,23 @@
+name: SpellAbilities
+version: 2.13.0
+main: com.lovable.spells.SpellAbilitiesPlugin
+api-version: '26.2'
+description: Spell abilities, dragon egg powers and blood traders.
+author: SpellAbilities
+commands:
+  givespell:
+    description: Give a spell to a player.
+    usage: /givespell <player> <spell>
+    permission: spellabilities.admin
+  givesoul:
+    description: Give a spell to a player.
+    usage: /givesoul <player> <spell>
+    permission: spellabilities.admin
+  blood:
+    description: Manage the blood traders.
+    usage: /blood <spawn|edit>
+    permission: spellabilities.admin
+permissions:
+  spellabilities.admin:
+    description: Manage spells and blood traders.
+    default: op
